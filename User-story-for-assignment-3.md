@@ -6,4 +6,4 @@ Conversation:
     The deck consists of 40 cards, divided into 4 suits: Coins, Cups, Swords and Clubs. 
     Each Suit consists of 1-7, Jack, Knight, and King. The "Ace" is 1, and is low. 
 -The game logic (such as remove and move) should work for both decks. 
-Confirmation: The game plays like it's expected to for whatever deck is chosen.
+Confirmation: The user has to select which deck that he/she wants to play with. Then, the game will use the selected deck (Standard or Spanish Deck).  
